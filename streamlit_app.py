@@ -68,6 +68,7 @@ def speichere_csv(df, file_id):
 # 🔹 STREAMLIT-APP
 # -------------------------------------------------
 def main():
+    df_anzeige = pd.DataFrame()
     st.set_page_config(page_title="RaceKino Rundenzeiten", layout="wide")
 
     # ---- Design ----
@@ -241,7 +242,7 @@ def main():
                 speichere_csv(df, RUNDENZEITEN_FILE_ID)
                 st.success("✅ Eintrag gelöscht!")
 
-    # ---- Download & Alle löschen ----
+    # ---- Download & Alles löschen ----
     col_a, col_b = st.columns(2)
     with col_a:
         st.download_button(
